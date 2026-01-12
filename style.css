@@ -4,136 +4,175 @@ section{
     width: 1000px; 
     height: 200vh;
     margin: 0 auto;
-    padding: 2% 0;
-    position: relative;
-    display:flex;
-    /* grid-template-columns:repeat(12,1fr) */
-    flex-direction: column;
-}section:hover{
-    color: aliceblue;
-    border: gold 3px solid;
+    padding: 2% 5%;
+    display:grid;
+    grid-template-columns:repeat(12,1fr);
+    gap:10px;
 }
 .elmeant{
-    margin: 10px 10px;
-    border: 1px solid rgb(227, 157, 96);
-    height: 10vh;
+
+    height: 20vh;
     width: 100%; 
     transition: .5s;
-    border-radius: 35px;
-    position: sticky;
+    background-color: rgb(243, 247, 247);
+    border: 1px solid red;
+    border-radius: 50px;
+    position: absolute;
+
+
+}
+/* --------------------------------------- */
+@keyframes Moveing {
+    from {
+        transform: translateX(0);
+
+    }to{
+        transform: translateX(1000px);
+    }
     
 }
 
+
+
+
+
+/* --------------------------------------------------- */
  .div_one{
     grid-column-start: 1;
     grid-column-end: 5;
-    background-color: aqua;
     position: sticky;
-    top: 5%;
+    top: 5px;
+    background-image: url(/images/1.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    animation-name: Moveing;
+    transition: 2s;
+
 } 
-
-
-
-
-
-/* .div_one{
-    grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
-    position: sticky;
-    top: 5%;
-}
 .div_two{
     grid-column-start: 5;
     grid-column-end: 9;
-    grid-row-start: 2;
-    grid-row-end: 2;
-    background-color: aqua;
     position: sticky;
-    top: 5%;
+    top: 5px;
+    background-image: url(/images/2.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
 }
 .div_three{
     grid-column-start: 9;
     grid-column-end: 13;
-    background-color: aqua;
     position: sticky;
-    top: 5%;
-    grid-row-start: 3;
-    grid-row-end: 3;
+    top: 5px;
+    background-image: url(/images/3.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
+/* ----------------------------------------------- */
 .div_four{
     grid-column-start: 1;
-    grid-column-end: 3;
-    grid-row-start: 3;
-    grid-row-end: 3;
-    background-color: aqua;
+    grid-column-end: 4;
     position: sticky;
-    top: 5%;
+    top: 170px;
+    background-image: url(/images/4.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
 }
 .div_five{
-        grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
+    grid-column-start: 4;
+    grid-column-end: 13;
     position: sticky;
-    top: 5%;
+    top: 170px;
+    background-image: url(/images/5.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
+/* ---------------------------------------------- */
 .div_six{
     grid-column-start: 1;
     grid-column-end: 5;
-    background-color: aqua;
     position: sticky;
-    top: 5%;
+    top: 330px;
+    opacity: 0.9;
+    background-image: url(/images/6.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 .div_seven{
-    grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
+    grid-column-start: 5;
+    grid-column-end: 10;
     position: sticky;
-    top: 5%;
-}
-.div_eight{
-    grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
-    position: sticky;
-    top: 5%;
-}
-.div_none{
-    grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
-    position: sticky;
-    top: 5%;
-}
+    opacity: 0.9;
+    background-image: url(/images/7.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+top: 330px;}
 
-.div_ten{
-    grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
+.div_eight{
+    grid-column-start: 10;
+    grid-column-end: 13;
     position: sticky;
-    top: 5%;
+    opacity: 0.9;
+top: 330px;
+background-image: url(/images/8.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+/* -------------------------------------------- */
+.div_nane{
+    grid-column-start: 1;
+    grid-column-end: 4;
+    position: sticky;
+    top: 500px; 
+    opacity: 0.7;
+    background-image: url(/images/9.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+ 
+}
+.div_ten{
+    grid-column-start: 4;
+    grid-column-end: 7;
+    position: sticky;
+    top: 500px;
+        opacity: 0.7;
+        background-image: url(/images/10.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
 }
 .div_one_1{
-    grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
+    grid-column-start: 7;
+    grid-column-end: 9;
     position: sticky;
-    top: 5%;
+    top: 500px;
+    background-image: url(/images/11.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
 }
 .div_two_2{
-    grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
+    grid-column-start: 9;
+    grid-column-end: 13;
     position: sticky;
-    top: 5%;
+    top: 500px;
+    opacity: 0.7;
+    background-image: url(/images/12.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
-    //**
-
-
-.div_three_3{
-    grid-column-start: 1;
-    grid-column-end: 5;
-    background-color: aqua;
-    position: sticky;
-    top: 5%;
-} 
+ /*--------------------------------------------------  */
